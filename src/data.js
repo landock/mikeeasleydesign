@@ -157,13 +157,6 @@ const socialLinks = [
   { label: "Resume", href: profile.resumeHref },
 ];
 
-const inquiries = [
-  "Consulting Project",
-  "Fractional Frontend Lead",
-  "Frontend Modernization",
-  "AI Product / Internal Tooling",
-];
-
 export {
   profile,
   navigation,
@@ -172,5 +165,4 @@ export {
   projects,
   competencies,
   socialLinks,
-  inquiries,
 };

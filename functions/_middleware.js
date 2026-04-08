@@ -19,7 +19,7 @@ export const onRequest = (context) =>
       const payload = {
         name: String(formData.get("name") || "").trim(),
         email: String(formData.get("email") || "").trim(),
-        inquiry: String(formData.get("inquiry") || "").trim(),
+        subject: String(formData.get("subject") || "").trim(),
         message: String(formData.get("message") || "").trim(),
         submittedAt: new Date().toISOString(),
       };
@@ -52,12 +52,14 @@ export const onRequest = (context) =>
         body: JSON.stringify({
           from: fromEmail,
           to: [toEmail],
-          subject: `New inquiry: ${payload.inquiry}${payload.name ? ` from ${payload.name}` : ""}`,
+          subject: payload.subject
+            ? `New inquiry: ${payload.subject}${payload.name ? ` from ${payload.name}` : ""}`
+            : `New inquiry${payload.name ? ` from ${payload.name}` : ""}`,
           reply_to: payload.email,
           text: [
             `Name: ${payload.name || "Not provided"}`,
             `Email: ${payload.email}`,
-            `Inquiry: ${payload.inquiry || "Not provided"}`,
+            `Subject: ${payload.subject || "Not provided"}`,
             `Submitted: ${payload.submittedAt}`,
             "",
             payload.message,

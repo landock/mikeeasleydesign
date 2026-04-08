@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name mikeeasleydesign"
   },
   "dependencies": {
     "@cloudflare/pages-plugin-static-forms": "^1.0.3",

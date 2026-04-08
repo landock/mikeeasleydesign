@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
-import { profile, navigation, values, experiences, projects, competencies, socialLinks, inquiries } from "./data";
+import { profile, navigation, values, experiences, projects, competencies, socialLinks } from "./data";
 
 function App() {
   const [activeSection, setActiveSection] = useState("about");
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    inquiry: inquiries[0],
+    subject: "",
     message: "",
   });
   const [submitState, setSubmitState] = useState("idle");
@@ -73,7 +73,7 @@ function App() {
         setFormData({
           name: "",
           email: "",
-          inquiry: inquiries[0],
+          subject: "",
           message: "",
         });
       })
@@ -286,14 +286,15 @@ function App() {
 
             <div className="contact-row field-row-secondary">
               <label className="field">
-                <span>Inquiry Type</span>
-                <select name="inquiry" onChange={handleChange} value={formData.inquiry}>
-                  {inquiries.map((option) => (
-                    <option key={option} value={option}>
-                      {option}
-                    </option>
-                  ))}
-                </select>
+                <span>Subject</span>
+                <input
+                  maxLength="80"
+                  name="subject"
+                  onChange={handleChange}
+                  placeholder="Short subject"
+                  type="text"
+                  value={formData.subject}
+                />
               </label>
             </div>
 
