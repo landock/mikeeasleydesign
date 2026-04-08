@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#f7f9ff",
+              "tertiary-dim": "#465467",
+              "error-dim": "#4e0309",
+              "primary-dim": "#455368",
+              "on-tertiary": "#f7f9ff",
+              "on-error-container": "#752121",
+              "on-secondary-fixed": "#314055",
+              "surface": "#f7f9fb",
+              "surface-container-low": "#f0f4f7",
+              "inverse-surface": "#0b0f10",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#324054",
+              "tertiary-container": "#cfdef5",
+              "on-tertiary-fixed": "#2e3d4e",
+              "tertiary-fixed": "#cfdef5",
+              "inverse-on-surface": "#9a9d9f",
+              "surface-container": "#e8eff3",
+              "secondary-fixed-dim": "#c5d6f0",
+              "on-tertiary-fixed-variant": "#4a596c",
+              "outline": "#717c82",
+              "background": "#f7f9fb",
+              "inverse-primary": "#d5e3fd",
+              "on-secondary-container": "#435368",
+              "on-primary-container": "#455367",
+              "surface-bright": "#f7f9fb",
+              "secondary-container": "#d3e4fe",
+              "on-background": "#2a3439",
+              "on-primary": "#f6f7ff",
+              "on-error": "#fff7f6",
+              "tertiary-fixed-dim": "#c1d0e6",
+              "primary-fixed": "#d5e3fd",
+              "primary-container": "#d5e3fd",
+              "outline-variant": "#a9b4b9",
+              "secondary": "#506076",
+              "on-surface-variant": "#566166",
+              "surface-tint": "#515f74",
+              "error": "#9f403d",
+              "primary-fixed-dim": "#c7d5ee",
+              "secondary-dim": "#44546a",
+              "tertiary": "#526073",
+              "primary": "#515f74",
+              "error-container": "#fe8983",
+              "surface-container-high": "#e1e9ee",
+              "on-surface": "#2a3439",
+              "on-tertiary-container": "#414f62",
+              "secondary-fixed": "#d3e4fe",
+              "surface-container-highest": "#d9e4ea",
+              "surface-dim": "#cfdce3",
+              "on-primary-fixed-variant": "#4e5c71",
+              "on-secondary-fixed-variant": "#4d5d73",
+              "surface-variant": "#d9e4ea"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Newsreader', serif; }
+        .glass-nav { backdrop-filter: blur(12px); }
+        .asymmetric-grid { display: grid; grid-template-columns: 1fr 2fr; }
+        @media (max-width: 768px) { .asymmetric-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-xl flex justify-between items-center px-8 md:px-16 py-6 max-w-screen-2xl mx-auto transition-colors duration-300">
+<div class="text-xl font-bold italic text-slate-800 dark:text-slate-100 Newsreader">DevPortfolio</div>
+<div class="hidden md:flex gap-10">
+<a class="text-slate-900 dark:text-white font-semibold border-b border-slate-400 font-serif text-lg tracking-tight Newsreader transition-colors duration-300" href="#about">About</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 font-serif text-lg tracking-tight Newsreader transition-colors duration-300" href="#experience">Experience</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 font-serif text-lg tracking-tight Newsreader transition-colors duration-300" href="#projects">Projects</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 font-serif text-lg tracking-tight Newsreader transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-md font-body text-sm font-medium hover:opacity-90 transition-opacity">Resume</button>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="pt-48 pb-32 px-8 md:px-16 max-w-screen-2xl mx-auto min-h-screen flex flex-col justify-center" id="about">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7">
+<h1 class="text-6xl md:text-8xl font-headline font-bold tracking-tight mb-8 text-on-surface">
+                        Julian <span class="italic font-normal">Vance.</span>
+</h1>
+<p class="text-2xl md:text-3xl font-serif italic text-primary mb-12 leading-relaxed">
+                        Full-stack developer building robust, <br class="hidden md:block"/> scalable digital experiences.
+                    </p>
+<div class="flex gap-6 items-center">
+<div class="h-px w-24 bg-outline-variant opacity-30"></div>
+<p class="font-body text-sm tracking-widest uppercase text-on-surface-variant">Based in San Francisco</p>
+</div>
+</div>
+<div class="md:col-span-5 md:pl-12 border-l border-outline-variant/10 hidden md:block">
+<div class="space-y-8">
+<p class="font-body text-on-surface-variant leading-relaxed italic text-lg">
+                            "I translate complex requirements into elegant architectural solutions, focusing on performance and user-centric design principles."
+                        </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 group">
+<span class="w-1.5 h-1.5 bg-primary rounded-full group-hover:scale-150 transition-transform"></span>
+<span class="font-label text-sm uppercase tracking-widest text-on-surface">Architectural Precision</span>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="w-1.5 h-1.5 bg-primary rounded-full group-hover:scale-150 transition-transform"></span>
+<span class="font-label text-sm uppercase tracking-widest text-on-surface">Scalable Systems</span>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="w-1.5 h-1.5 bg-primary rounded-full group-hover:scale-150 transition-transform"></span>
+<span class="font-label text-sm uppercase tracking-widest text-on-surface">Creative Engineering</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="bg-surface-container-low py-32 px-8 md:px-16" id="experience">
+<div class="max-w-screen-2xl mx-auto">
+<div class="asymmetric-grid gap-16 md:gap-32">
+<div class="sticky top-32 h-fit">
+<h2 class="text-4xl font-headline font-semibold text-on-surface mb-4">Professional <br/>Trajectory</h2>
+<p class="text-on-surface-variant max-w-xs font-body">A chronicle of technical leadership and architectural precision.</p>
+</div>
+<div class="space-y-24">
+<!-- Experience Item 1 -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-4">
+<h3 class="text-2xl font-headline font-bold">Lead Software Engineer</h3>
+<span class="font-body text-sm text-outline">2021 — PRESENT</span>
+</div>
+<p class="text-primary font-serif italic text-lg mb-6">Lumina Technologies</p>
+<ul class="space-y-4 text-on-surface-variant font-body leading-relaxed max-w-2xl">
+<li>Architected a microservices-based distributed system handling 1.2M concurrent requests.</li>
+<li>Pioneered the migration from monolithic architecture to a headless CMS structure.</li>
+<li>Mentored a cross-functional team of 12 engineers, improving sprint velocity by 40%.</li>
+</ul>
+</div>
+<!-- Experience Item 2 -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-4">
+<h3 class="text-2xl font-headline font-bold">Senior Full Stack Developer</h3>
+<span class="font-body text-sm text-outline">2018 — 2021</span>
+</div>
+<p class="text-primary font-serif italic text-lg mb-6">Arcane Digital Studio</p>
+<ul class="space-y-4 text-on-surface-variant font-body leading-relaxed max-w-2xl">
+<li>Built complex data visualization dashboards for Fortune 500 clients using React and D3.js.</li>
+<li>Optimized backend API performance by 65% through strategic caching and indexing.</li>
+<li>Implemented automated CI/CD pipelines reducing deployment errors by 90%.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section (Bento Grid) -->
+<section class="py-32 px-8 md:px-16 max-w-screen-2xl mx-auto" id="projects">
+<h2 class="text-4xl font-headline font-semibold text-on-surface mb-16 text-center italic underline underline-offset-8 decoration-outline-variant/30">Selected Works</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-auto">
+<!-- Project 1 (Large) -->
+<div class="md:col-span-8 bg-surface-container-low p-12 rounded-none flex flex-col justify-between hover:bg-surface-container-highest transition-colors duration-500">
+<div>
+<div class="flex justify-between items-start mb-8">
+<h3 class="text-3xl font-headline font-bold">Atlas: Global Financial Ledger</h3>
+<a class="text-primary hover:opacity-70" href="#">
+<span class="material-symbols-outlined">north_east</span>
+</a>
+</div>
+<p class="text-on-surface-variant font-body text-lg leading-relaxed max-w-xl mb-8">
+                            A high-concurrency fintech platform designed for real-time currency conversion and cross-border settlements using blockchain-inspired ledgering.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-label">Next.js</span>
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-label">Rust</span>
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-label">PostgreSQL</span>
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-label">Redis</span>
+</div>
+</div>
+<!-- Project 2 (Small) -->
+<div class="md:col-span-4 bg-primary text-on-primary p-12 rounded-none flex flex-col justify-between hover:opacity-95 transition-opacity">
+<div>
+<h3 class="text-2xl font-headline font-bold mb-6 italic">AetherOS</h3>
+<p class="font-body text-sm leading-relaxed mb-8 opacity-90">
+                            A minimalist browser-based operating system shell for extreme focus and productivity.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white/10 text-on-primary rounded-full text-[10px] uppercase tracking-widest font-label">WebAssembly</span>
+<span class="px-3 py-1 bg-white/10 text-on-primary rounded-full text-[10px] uppercase tracking-widest font-label">Svelte</span>
+</div>
+</div>
+<!-- Project 3 (Small) -->
+<div class="md:col-span-5 bg-surface-container-low p-12 rounded-none flex flex-col justify-between hover:bg-surface-container-highest transition-colors duration-500">
+<div>
+<h3 class="text-2xl font-headline font-bold mb-6">Synthetix</h3>
+<p class="font-body text-sm leading-relaxed text-on-surface-variant mb-8">
+                            AI-driven audio synthesis engine for generative cinematic soundscapes.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-[10px] uppercase tracking-widest font-label">Python</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-[10px] uppercase tracking-widest font-label">PyTorch</span>
+</div>
+</div>
+<!-- Project 4 (Wide) -->
+<div class="md:col-span-7 bg-surface-container-low p-12 rounded-none flex flex-col justify-between hover:bg-surface-container-highest transition-colors duration-500">
+<div class="flex gap-8 items-start">
+<div class="flex-1">
+<h3 class="text-2xl font-headline font-bold mb-6">Veridian Cloud</h3>
+<p class="font-body text-sm leading-relaxed text-on-surface-variant mb-8">
+                                Green-computing monitoring suite for AWS and Azure infrastructures, optimizing for carbon footprint reduction.
+                            </p>
+</div>
+<img class="w-24 h-24 object-cover filter grayscale opacity-50" data-alt="abstract cosmic satellite data visualization with glowing blue lines and network connections on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXJuuajUo3S8Woxy61U3f2tOQLNN_ne1yMrNzwvmHZdwkwDq447BPk8lqyzz1TGxb8JoM320MHFndJXz3_s9GirM-gppx9mODyvSCIa2aMJr6N7tH3xbU1SxVMXgLnUE4cy-yEhhZmmHvbGP4_QjsMxvK0_fzZNaX_N31Up54CDTUyLCxnhDTCD8rc3PaORWbimufXXmgU6SwDelePlJb3dfICHaLJRbxtDzjPHOjy_BR9bM6hUqPh2KiGakGQXYsUAilPtlp6c764"/>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-[10px] uppercase tracking-widest font-label">Go</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-[10px] uppercase tracking-widest font-label">Terraform</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-[10px] uppercase tracking-widest font-label">Docker</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="bg-surface py-32 px-8 md:px-16 border-t border-outline-variant/10">
+<div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row gap-16 md:items-end">
+<div class="flex-1">
+<h2 class="text-sm font-label uppercase tracking-widest text-outline mb-12">Core Competencies</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-y-12 gap-x-8">
+<div>
+<h4 class="font-headline text-xl mb-4 italic">Frontend</h4>
+<p class="font-body text-on-surface-variant text-sm leading-loose">React, TypeScript, Next.js, Tailwind, GSAP, Three.js</p>
+</div>
+<div>
+<h4 class="font-headline text-xl mb-4 italic">Backend</h4>
+<p class="font-body text-on-surface-variant text-sm leading-loose">Node.js, Rust, Go, Python, GraphQL, REST APIs</p>
+</div>
+<div>
+<h4 class="font-headline text-xl mb-4 italic">Cloud</h4>
+<p class="font-body text-on-surface-variant text-sm leading-loose">AWS, GCP, Docker, Kubernetes, Terraform, CI/CD</p>
+</div>
+<div>
+<h4 class="font-headline text-xl mb-4 italic">Data</h4>
+<p class="font-body text-on-surface-variant text-sm leading-loose">PostgreSQL, Redis, MongoDB, ElasticSearch, Pinecone</p>
+</div>
+</div>
+</div>
+<div class="md:w-1/3 bg-surface-container-high p-12">
+<p class="font-serif italic text-xl leading-relaxed text-on-surface mb-8">
+                        "Focusing on the intersection of aesthetic design and architectural integrity."
+                    </p>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-weight="fill">verified</span>
+<span class="font-body text-xs font-bold uppercase tracking-widest">Certified Solutions Architect</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-48 px-8 md:px-16 text-center max-w-screen-md mx-auto" id="contact">
+<h2 class="text-5xl md:text-7xl font-headline font-bold mb-12 tracking-tight">Let's build something <span class="italic font-normal">extraordinary.</span></h2>
+<div class="flex flex-col md:flex-row gap-8 justify-center items-center">
+<a class="text-2xl font-serif text-primary hover:text-primary-dim transition-colors border-b-2 border-primary/20 pb-2" href="mailto:hello@julianvance.dev">hello@julianvance.dev</a>
+<span class="hidden md:block text-outline-variant">•</span>
+<p class="font-body text-on-surface-variant">Available for select projects in 2024</p>
+</div>
+<form class="mt-24 text-left space-y-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="border-b border-outline-variant/30 py-4 focus-within:border-primary transition-all duration-300">
+<label class="block text-[10px] uppercase tracking-[0.2em] text-outline mb-2">Name</label>
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-on-surface font-headline text-lg placeholder:text-outline-variant/50" placeholder="Your name" type="text"/>
+</div>
+<div class="border-b border-outline-variant/30 py-4 focus-within:border-primary transition-all duration-300">
+<label class="block text-[10px] uppercase tracking-[0.2em] text-outline mb-2">Inquiry Type</label>
+<select class="w-full bg-transparent border-none p-0 focus:ring-0 text-on-surface font-headline text-lg appearance-none">
+<option>Collaboration</option>
+<option>Full-time Role</option>
+<option>Consulting</option>
+<option>Speaking</option>
+</select>
+</div>
+</div>
+<div class="border-b border-outline-variant/30 py-4 focus-within:border-primary transition-all duration-300">
+<label class="block text-[10px] uppercase tracking-[0.2em] text-outline mb-2">Message</label>
+<textarea class="w-full bg-transparent border-none p-0 focus:ring-0 text-on-surface font-headline text-lg placeholder:text-outline-variant/50 resize-none" placeholder="Tell me about your project" rows="2"></textarea>
+</div>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-none font-body text-sm font-bold tracking-widest uppercase hover:bg-primary-dim transition-all group flex items-center gap-4" type="submit">
+                    Send Message
+                    <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+</button>
+</form>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-slate-100 dark:bg-slate-950 w-full py-12 px-8 md:px-16 transition-colors duration-300">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 w-full max-w-screen-2xl mx-auto">
+<div class="font-sans text-sm tracking-wide Inter text-slate-500 dark:text-slate-400">© 2024 Developer Portfolio. Built with precision.</div>
+<div class="flex gap-8">
+<a class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 underline underline-offset-4 transition-all opacity-100 hover:opacity-100 font-sans text-sm tracking-wide Inter" href="#">Email</a>
+<a class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 underline underline-offset-4 transition-all opacity-100 hover:opacity-100 font-sans text-sm tracking-wide Inter" href="#">LinkedIn</a>
+<a class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 underline underline-offset-4 transition-all opacity-100 hover:opacity-100 font-sans text-sm tracking-wide Inter" href="#">GitHub</a>
+<a class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 underline underline-offset-4 transition-all opacity-100 hover:opacity-100 font-sans text-sm tracking-wide Inter" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+</body></html>
