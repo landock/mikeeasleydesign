@@ -1,5 +1,13 @@
 import { useEffect, useMemo, useState } from "react";
-import { profile, navigation, values, experiences, projects, competencies, socialLinks } from "./data";
+import {
+  profile,
+  navigation,
+  values,
+  experiences,
+  projects,
+  competencies,
+  socialLinks,
+} from "./data";
 
 function App() {
   const [activeSection, setActiveSection] = useState("about");
@@ -10,7 +18,9 @@ function App() {
     message: "",
   });
   const [submitState, setSubmitState] = useState("idle");
-  const [submitMessage, setSubmitMessage] = useState("Submissions go straight to my inbox.");
+  const [submitMessage, setSubmitMessage] = useState(
+    "Submissions go straight to my inbox.",
+  );
 
   const year = useMemo(() => new Date().getFullYear(), []);
 
@@ -73,7 +83,6 @@ function App() {
         setFormData({
           name: "",
           email: "",
-          subject: "",
           message: "",
         });
       })
@@ -85,25 +94,30 @@ function App() {
 
   return (
     <div className="page-shell">
-        <div className="paper-grain" aria-hidden="true" />
-        <header className="site-header">
-          <nav className="site-nav">
-            <div className="nav-links" aria-label="Primary">
-              {navigation.map((item) => (
+      <div className="paper-grain" aria-hidden="true" />
+      <header className="site-header">
+        <nav className="site-nav">
+          <div className="nav-links" aria-label="Primary">
+            {navigation.map((item) => (
               <a
                 key={item.id}
-                className={activeSection === item.id ? "nav-link is-active" : "nav-link"}
+                className={
+                  activeSection === item.id ? "nav-link is-active" : "nav-link"
+                }
                 href={`#${item.id}`}
               >
                 {item.label}
               </a>
-              ))}
-            </div>
-            <a className="button button-primary nav-cta" href={profile.primaryCta.href}>
-              {profile.primaryCta.label}
-            </a>
-          </nav>
-        </header>
+            ))}
+          </div>
+          <a
+            className="button button-primary nav-cta"
+            href={profile.primaryCta.href}
+          >
+            {profile.primaryCta.label}
+          </a>
+        </nav>
+      </header>
 
       <main>
         <section className="hero reveal" id="about">
@@ -114,10 +128,16 @@ function App() {
             </h1>
             <p className="hero-lead">{profile.lead}</p>
             <div className="hero-actions">
-              <a className="button button-primary" href={profile.primaryCta.href}>
+              <a
+                className="button button-primary"
+                href={profile.primaryCta.href}
+              >
                 {profile.primaryCta.label}
               </a>
-              <a className="button button-secondary" href={profile.secondaryCta.href}>
+              <a
+                className="button button-secondary"
+                href={profile.secondaryCta.href}
+              >
                 {profile.secondaryCta.label}
               </a>
             </div>
@@ -248,8 +268,9 @@ function App() {
               Got a frontend problem that needs <span>someone who ships?</span>
             </h2>
             <div className="contact-meta">
-              <a href="mailto:mike.easley@gmail.com">mike.easley@gmail.com</a>
-              <p>Tell me what is shipping, what is stuck, or what feels rough.</p>
+              <p>
+                Tell me what is shipping, what is stuck, or what feels rough.
+              </p>
             </div>
           </div>
 
@@ -284,20 +305,6 @@ function App() {
               </label>
             </div>
 
-            <div className="contact-row field-row-secondary">
-              <label className="field">
-                <span>Subject</span>
-                <input
-                  maxLength="80"
-                  name="subject"
-                  onChange={handleChange}
-                  placeholder="Short subject"
-                  type="text"
-                  value={formData.subject}
-                />
-              </label>
-            </div>
-
             <label className="field field-message">
               <span>Message</span>
               <textarea
@@ -310,10 +317,16 @@ function App() {
             </label>
 
             <div className="contact-actions">
-              <button className="button button-primary" disabled={submitState === "submitting"} type="submit">
+              <button
+                className="button button-primary"
+                disabled={submitState === "submitting"}
+                type="submit"
+              >
                 {submitState === "submitting" ? "Sending..." : "Send Message"}
               </button>
-              <p className={`form-note ${submitState !== "idle" ? `is-${submitState}` : ""}`}>
+              <p
+                className={`form-note ${submitState !== "idle" ? `is-${submitState}` : ""}`}
+              >
                 {submitMessage}
               </p>
             </div>
@@ -322,7 +335,7 @@ function App() {
       </main>
 
       <footer className="site-footer">
-        <p>© {year} Michael Patrick Easley.</p>
+        <p>© {year} Michael Easley</p>
         <div className="footer-links">
           {socialLinks.map((link) => (
             <a

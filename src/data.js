@@ -14,14 +14,14 @@ const profile = {
     { value: "15m to 2m", label: "Build time after pipeline cleanup" },
     { value: "Vue 2 to 3", label: "Frontend modernization without a reset" },
   ],
-  resumeHref: "/resume.html",
+  resumeHref: "/resume.pdf",
   primaryCta: {
     label: "Start a Project",
     href: "#contact",
   },
   secondaryCta: {
     label: "See Resume",
-    href: "/resume.html",
+    href: "/resume.pdf",
   },
 };
 
